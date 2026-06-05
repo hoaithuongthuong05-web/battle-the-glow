@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+  name="viewport"
+  content="width=device-width, initial-scale=1.0"/>
+
+  <title>
+    Battle The Glow - Garnier
+  </title>
+
+  <link rel="preconnect"
+  href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+  href="https://fonts.gstatic.com"
+  crossorigin>
+
+  <link
+  href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+  rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+
+      min-height:100vh;
+
+      overflow:hidden;
+
+      display:flex;
+
+      justify-content:center;
+
+      align-items:center;
+
+      position:relative;
+
+      font-family:'Poppins',sans-serif;
+
+      background:
+      linear-gradient(
+      180deg,
+      #effff3 0%,
+      #d8ffe3 40%,
+      #b7f5c7 100%
+      );
+
+    }
+
+    .bg-glow1{
+
+      position:absolute;
+
+      width:500px;
+      height:500px;
+
+      background:#7dff9c55;
+
+      border-radius:50%;
+
+      filter:blur(70px);
+
+      top:-120px;
+      left:-120px;
+
+    }
+
+    .bg-glow2{
+
+      position:absolute;
+
+      width:420px;
+      height:420px;
+
+      background:#8effc255;
+
+      border-radius:50%;
+
+      filter:blur(70px);
+
+      bottom:-100px;
+      right:-100px;
+
+    }
+
+    .leaf{
+
+      position:absolute;
+
+      opacity:0.18;
+
+      font-size:100px;
+
+      animation:floatLeaf 7s ease-in-out infinite;
+
+    }
+
+    .leaf1{
+      top:10%;
+      left:5%;
+    }
+
+    .leaf2{
+      bottom:8%;
+      right:5%;
+      animation-delay:2s;
+    }
+
+    @keyframes floatLeaf{
+
+      0%,100%{
+        transform:translateY(0px) rotate(0deg);
+      }
+
+      50%{
+        transform:translateY(-18px) rotate(8deg);
+      }
+
+    }
+
+    .container{
+
+      width:92%;
+
+      max-width:430px;
+
+      background:rgba(255,255,255,0.45);
+
+      border:1px solid rgba(255,255,255,0.4);
+
+      backdrop-filter:blur(18px);
+
+      border-radius:38px;
+
+      padding:40px 28px;
+
+      text-align:center;
+
+      z-index:5;
+
+      box-shadow:
+      0 10px 35px rgba(0,0,0,0.08);
+
+      animation:fadeUp 1s ease;
+
+    }
+
+    @keyframes fadeUp{
+
+      from{
+        opacity:0;
+        transform:translateY(30px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+
+    }
+
+    .tag{
+
+      display:inline-block;
+
+      padding:10px 22px;
+
+      border-radius:999px;
+
+      background:#ffffffcc;
+
+      color:#1f9c57;
+
+      font-size:12px;
+
+      letter-spacing:2px;
+
+      font-weight:600;
+
+      margin-bottom:24px;
+
+    }
+
+    .logo{
+
+      font-size:54px;
+
+      margin-bottom:12px;
+
+      animation:bounce 3s infinite;
+
+    }
+
+    @keyframes bounce{
+
+      0%,100%{
+        transform:translateY(0px);
+      }
+
+      50%{
+        transform:translateY(-8px);
+      }
+
+    }
+
+    h1{
+
+      font-size:38px;
+
+      line-height:1.3;
+
+      color:#15803d;
+
+      margin-bottom:22px;
+
+      font-weight:700;
+
+    }
+
+    .sub{
+
+      color:#4b6654;
+
+      font-size:17px;
+
+      line-height:1.7;
+
+      margin-bottom:26px;
+
+    }
+
+    .name-box{
+
+      margin-bottom:26px;
+
+    }
+
+    .name-box input{
+
+      width:100%;
+
+      padding:20px;
+
+      border:none;
+
+      border-radius:20px;
+
+      outline:none;
+
+      font-size:18px;
+
+      background:rgba(255,255,255,0.88);
+
+      color:#15803d;
+
+      box-shadow:
+      0 5px 15px rgba(0,0,0,0.05);
+
+    }
+
+    .name-box input::placeholder{
+
+      color:#6f8b76;
+
+    }
+
+    .main-btn{
+
+      width:100%;
+
+      border:none;
+
+      border-radius:999px;
+
+      padding:22px;
+
+      background:
+      linear-gradient(
+      90deg,
+      #22c55e,
+      #16a34a
+      );
+
+      color:white;
+
+      font-size:22px;
+
+      font-weight:700;
+
+      cursor:pointer;
+
+      transition:0.3s;
+
+      box-shadow:
+      0 0 20px rgba(34,197,94,.45),
+      0 12px 30px rgba(22,163,74,.25);
+
+      margin-bottom:18px;
+
+    }
+
+    .main-btn:hover{
+
+      transform:
+      translateY(-4px)
+      scale(1.02);
+
+    }
+
+    .secondary-btn{
+
+      border:none;
+
+      background:white;
+
+      color:#666;
+
+      border-radius:999px;
+
+      padding:16px 30px;
+
+      font-size:18px;
+
+      box-shadow:
+      0 5px 15px rgba(0,0,0,0.05);
+
+    }
+
+    .sparkle{
+
+      position:absolute;
+
+      font-size:24px;
+
+      animation:twinkle 2s infinite;
+
+    }
+
+    @keyframes twinkle{
+
+      0%,100%{
+        opacity:0.3;
+        transform:scale(0.8);
+      }
+
+      50%{
+        opacity:1;
+        transform:scale(1.2);
+      }
+
+    }
+
+    .popup{
+
+      position:fixed;
+
+      inset:0;
+
+      background:rgba(0,0,0,0.35);
+
+      display:none;
+
+      justify-content:center;
+
+      align-items:center;
+
+      z-index:100;
+
+    }
+
+    .popup-box{
+
+      width:85%;
+
+      max-width:360px;
+
+      background:white;
+
+      border-radius:30px;
+
+      padding:35px;
+
+      text-align:center;
+
+      animation:popupShow 0.35s ease;
+
+    }
+
+    @keyframes popupShow{
+
+      from{
+        transform:scale(0.7);
+        opacity:0;
+      }
+
+      to{
+        transform:scale(1);
+        opacity:1;
+      }
+
+    }
+
+    .popup-box h2{
+
+      color:#16a34a;
+
+      margin-bottom:16px;
+
+      font-size:28px;
+
+    }
+
+    .popup-box p{
+
+      color:#555;
+
+      line-height:1.7;
+
+      margin-bottom:24px;
+
+      font-size:17px;
+
+    }
+
+    .popup-box button{
+
+      border:none;
+
+      background:#22c55e;
+
+      color:white;
+
+      padding:14px 28px;
+
+      border-radius:999px;
+
+      font-size:17px;
+
+      cursor:pointer;
+
+    }
+
+    .music-btn{
+
+      position:fixed;
+
+      top:22px;
+
+      right:22px;
+
+      width:52px;
+
+      height:52px;
+
+      border-radius:50%;
+
+      border:none;
+
+      background:white;
+
+      cursor:pointer;
+
+      font-size:20px;
+
+      z-index:50;
+
+      box-shadow:
+      0 5px 18px rgba(0,0,0,0.08);
+
+    }
+
+    .floating-item{
+
+      position:absolute;
+
+      animation:fall linear infinite;
+
+      pointer-events:none;
+
+    }
+
+    @keyframes fall{
+
+      from{
+        transform:
+        translateY(-120vh)
+        rotate(0deg);
+      }
+
+      to{
+        transform:
+        translateY(120vh)
+        rotate(360deg);
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="bg-glow1"></div>
+  <div class="bg-glow2"></div>
+
+  <div class="leaf leaf1">🍃</div>
+  <div class="leaf leaf2">🌿</div>
+
+  <div class="sparkle"
+  style="top:10%;left:15%;">
+    ✨
+  </div>
+
+  <div class="sparkle"
+  style="top:18%;right:12%;">
+    💚
+  </div>
+
+  <div class="sparkle"
+  style="bottom:12%;left:12%;">
+    ✨
+  </div>
+
+  <div class="sparkle"
+  style="bottom:16%;right:10%;">
+    🍃
+  </div>
+
+  <button class="music-btn"
+  onclick="toggleMusic()">
+
+    🎵
+
+  </button>
+
+  <div class="container">
+
+    <div class="tag">
+
+      GARNIER EXPERIENCE EVENT
+
+    </div>
+
+    <div class="logo">
+
+      🌿
+
+    </div>
+
+    <h1>
+
+      Chào mừng bạn đã tham gia
+      “Battle The Glow”
+
+    </h1>
+
+    <div class="sub">
+
+      Hội chợ trải nghiệm sản phẩm Garnier với
+      những hoạt động skincare, minigame và
+      check-in siêu xinh đang chờ bạn 💚
+
+    </div>
+
+    <div class="name-box">
+
+      <input
+      type="text"
+      id="username"
+      placeholder="Nhập tên của bạn nè ✨">
+
+    </div>
+
+    <button class="main-btn"
+    onclick="showPopup()">
+
+      TUI CHECKIN LIỀN NÈ ✨
+
+    </button>
+
+    <button class="secondary-btn">
+
+      Để tui xem thêm đã 👀
+
+    </button>
+
+  </div>
+
+  <div class="popup"
+  id="popup">
+
+    <div class="popup-box">
+
+      <h2>
+
+        ✨ Check-in thành công ✨
+
+      </h2>
+
+      <p id="popupText">
+
+      </p>
+
+      <button onclick="closePopup()">
+
+        Okiii ✨
+
+      </button>
+
+    </div>
+
+  </div>
+
+  <audio id="bgMusic" loop>
+
+    <source
+    src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8c8a73467.mp3?filename=dreamy-ambient-11157.mp3"
+    type="audio/mp3">
+
+  </audio>
+
+  <script>
+
+    function createFloating(){
+
+      const item =
+      document.createElement('div');
+
+      item.classList.add('floating-item');
+
+      const icons =
+      ['🍃','✨','🌿','💚'];
+
+      item.innerHTML =
+      icons[Math.floor(Math.random()*icons.length)];
+
+      item.style.left =
+      Math.random()*100 + 'vw';
+
+      item.style.fontSize =
+      (Math.random()*18 + 16) + 'px';
+
+      item.style.animationDuration =
+      (Math.random()*6 + 5) + 's';
+
+      document.body.appendChild(item);
+
+      setTimeout(()=>{
+
+        item.remove();
+
+      },11000);
+
+    }
+
+    setInterval(createFloating,400);
+
+    function showPopup(){
+
+      const username =
+      document.getElementById('username').value;
+
+      if(username.trim() === ''){
+
+        alert('Bạn chưa nhập tên kìa 😭');
+
+        return;
+
+      }
+
+      document
+      .getElementById('popup')
+      .style.display='flex';
+
+      document
+      .getElementById('popupText')
+      .innerHTML =
+
+      `
+      Hẹn gặp <b>${username}</b>
+      tại sự kiện “Battle The Glow”
+      của Garnier nha 💚
+      `;
+
+    }
+
+    function closePopup(){
+
+      document
+      .getElementById('popup')
+      .style.display='none';
+
+    }
+
+    let playing = false;
+
+    function toggleMusic(){
+
+      const music =
+      document.getElementById('bgMusic');
+
+      if(!playing){
+
+        music.play();
+
+        playing = true;
+
+      }else{
+
+        music.pause();
+
+        playing = false;
+
+      }
+
+    }
+
+  </script>
+
+</body>
+</html>
